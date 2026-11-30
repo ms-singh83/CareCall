@@ -1,0 +1,20 @@
+{
+  "name": "carecall",
+  "version": "1.0.0",
+  "description": "CareCall – a voice-first AI daily companion for senior citizens in India (Hindi, Hinglish, Punjabi, English).",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test/nlu.test.js"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
